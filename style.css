@@ -1,0 +1,251 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background: #f9f9f9;
+    color: #333;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 10%;
+    background: #f5f5f5;
+}
+
+header .logo a {
+    font-weight: bold;
+    font-size: 18px;
+    text-decoration: none;
+    color: #333;
+}
+
+header nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    font-size: 14px;
+    color: #333;
+}
+
+header nav .btn-portafolio {
+    background: #e91e63;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.button-exam a{
+    text-decoration: none;
+    background: #430b83;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+/* Vistas */
+.view {
+    display: none;
+    padding: 60px 10%;
+}
+
+.view.active {
+    display: block;
+}
+
+/* Hero */
+.hero {
+    background: #f0f0f0;
+    padding: 60px 10%;
+    text-align: left;
+}
+
+.hero h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.hero h1 .highlight {
+    color: #e91e63;
+}
+
+.hero p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.6;
+    max-width: 800px;
+}
+
+/* Fortalezas */
+.fortalezas {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.fortalezas h2 {
+    font-size: 24px;
+    margin-bottom: 40px;
+}
+
+.fortalezas .grid {
+    display: grid;
+    grid-template-columns: 50% 50%;
+    grid-template-rows: 33% 33% 33%;
+}
+
+.fortalezas .card {
+    padding: 20px;
+    text-align: left;
+    grid-template-columns: 50% 50%;
+    grid-template-rows: 50% 50%;
+    display: flex;
+    justify-content:space-between;
+}
+.fortalezas .card img{
+    margin-right: 1cap;
+    height: 20px;
+    width: auto;  
+}
+
+.fortalezas .card h3 {
+    display: flex;
+    justify-content:space-between;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.fortalezas .card p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.4;
+}
+/* Hobbies */
+.hobbies {
+    padding: 20px;
+    text-align: center;
+}
+.hobbies h2 {
+    margin-bottom: 30px;
+}  
+.hobbies h3 {
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+.hobbies .grid-hobbies {
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+    grid-template-rows: 50% 50%;
+    gap: 10px;
+}
+
+.hobbies img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+.box-hobbies
+{
+    margin: 0;
+    padding: 0;
+}
+/* Contacto */
+.contacto {
+  text-align: center;
+  padding: 60px;
+  background: #e5e5e5;
+}
+
+.contacto h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+.contacto button {
+  background: #e91e63;
+  color: #fff;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Portafolio */
+#portafolio h2 {
+  font-size: 26px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+#portafolio p {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #666;
+}
+
+#portafolio .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+#portafolio .card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+#portafolio .card h3 {
+  margin-bottom: 10px;
+}
+
+#portafolio .card a {
+  text-decoration: none;
+  color: #e91e63;
+  font-weight: bold;
+}
+
+/* Calculadora */
+#calculadora {
+  text-align: center;
+}
+
+#calculadora form {
+  display: flex;
+  flex-direction: column;
+  max-width: 300px;
+  margin: 0 auto;
+  gap: 15px;
+}
+
+#calculadora input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+#calculadora button {
+  background: #e91e63;
+  color: #fff;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #f5f5f5;
+  margin-top: 40px;
+}
